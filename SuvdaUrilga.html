@@ -1,0 +1,1468 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Болзооны Урилга ✨</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,700;1,700&family=DM+Sans:wght@400;500;600;700&family=Fredoka:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Manrope:wght@400;500;600;700;800&family=Montserrat:wght@600;700&family=Outfit:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@500;600;700&family=Quicksand:wght@600;700&family=Raleway:wght@600;700&family=Rubik:wght@600;700&family=Space+Grotesk:wght@600;700&display=swap');
+
+        :root {
+            --font-display: 'Poppins', sans-serif;
+            --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+            --bg-canvas: #eef4ff;
+            --bg-pattern: none;
+            --bg-pattern-size: auto;
+            --card-bg: #ffffff;
+            --soft-panel: #f5f8ff;
+            --ink-primary: #171923;
+            --ink-secondary: #646c7e;
+            --accent-main: #2563eb;
+            --accent-tint: rgba(37, 99, 235, 0.12);
+            --border-light: rgba(23, 25, 35, 0.09);
+            --card-shadow: 0 20px 44px -14px rgba(23, 25, 35, 0.12);
+        }
+        body[data-style="s1"] {
+            --bg-canvas: #eef4ff; --bg-pattern: none;
+            --card-bg: #ffffff; --soft-panel: #f5f8ff;
+            --ink-primary: #171923; --ink-secondary: #646c7e;
+            --accent-main: #2563eb; --accent-tint: rgba(37, 99, 235, 0.13);
+            --border-light: rgba(37, 99, 235, 0.14);
+        }
+        body.for-boy-theme[data-style="s1"] {
+            --bg-canvas: #fff0f6; --bg-pattern: none;
+            --card-bg: #ffffff; --soft-panel: #fff7fa;
+            --ink-primary: #271620; --ink-secondary: #7c5c6d;
+            --accent-main: #ec4899; --accent-tint: rgba(236, 72, 153, 0.14);
+            --border-light: rgba(236, 72, 153, 0.16);
+        }
+
+        body[data-style="s2"] {
+            --bg-canvas: #ecfdf5; --bg-pattern: none;
+            --card-bg: #ffffff; --soft-panel: #f2fdf8;
+            --ink-primary: #102a22; --ink-secondary: #4e6e63;
+            --accent-main: #059669; --accent-tint: rgba(5, 150, 105, 0.13);
+            --border-light: rgba(5, 150, 105, 0.16);
+        }
+        body.for-boy-theme[data-style="s2"] {
+            --bg-canvas: #f5f3ff; --bg-pattern: none;
+            --card-bg: #ffffff; --soft-panel: #faf8ff;
+            --ink-primary: #1e1836; --ink-secondary: #685f8c;
+            --accent-main: #8b5cf6; --accent-tint: rgba(139, 92, 246, 0.14);
+            --border-light: rgba(139, 92, 246, 0.16);
+        }
+
+        body[data-style="s3"] {
+            --bg-canvas: #e0f2fe;
+            --bg-pattern: radial-gradient(rgba(2, 132, 199, 0.16) 1.1px, transparent 1.1px);
+            --bg-pattern-size: 18px 18px;
+            --card-bg: #ffffff; --soft-panel: #f0f9ff;
+            --ink-primary: #0f2438; --ink-secondary: #4c6882;
+            --accent-main: #0284c7; --accent-tint: rgba(2, 132, 199, 0.14);
+            --border-light: rgba(2, 132, 199, 0.16);
+        }
+        body.for-boy-theme[data-style="s3"] {
+            --bg-canvas: #fff7ed;
+            --bg-pattern: radial-gradient(rgba(249, 115, 22, 0.15) 1.1px, transparent 1.1px);
+            --bg-pattern-size: 18px 18px;
+            --card-bg: #ffffff; --soft-panel: #fffaf5;
+            --ink-primary: #2d1b12; --ink-secondary: #7c5e4e;
+            --accent-main: #f43f5e; --accent-tint: rgba(244, 63, 94, 0.13);
+            --border-light: rgba(244, 63, 94, 0.16);
+        }
+
+        body[data-style="s4"] {
+            --bg-canvas: #e2e8f0; --bg-pattern: none;
+            --card-bg: #ffffff; --soft-panel: #f1f5f9;
+            --ink-primary: #0f172a; --ink-secondary: #475569;
+            --accent-main: #334155; --accent-tint: rgba(51, 65, 85, 0.13);
+            --border-light: rgba(51, 65, 85, 0.16);
+        }
+        body.for-boy-theme[data-style="s4"] {
+            --bg-canvas: #fdf2f8; --bg-pattern: none;
+            --card-bg: #ffffff; --soft-panel: #fef7fb;
+            --ink-primary: #2b1124; --ink-secondary: #7a526e;
+            --accent-main: #db2777; --accent-tint: rgba(219, 39, 119, 0.14);
+            --border-light: rgba(219, 39, 119, 0.16);
+        }
+
+        body[data-style="s5"] {
+            --bg-canvas: #fef3c7; --bg-pattern: none;
+            --card-bg: #fffdf7; --soft-panel: #fffbeb;
+            --ink-primary: #291d08; --ink-secondary: #785d32;
+            --accent-main: #d97706; --accent-tint: rgba(217, 119, 6, 0.14);
+            --border-light: rgba(217, 119, 6, 0.18);
+        }
+        body.for-boy-theme[data-style="s5"] {
+            --bg-canvas: #fae8ff; --bg-pattern: none;
+            --card-bg: #ffffff; --soft-panel: #fdf4ff;
+            --ink-primary: #2a1033; --ink-secondary: #785285;
+            --accent-main: #c026d3; --accent-tint: rgba(192, 38, 211, 0.14);
+            --border-light: rgba(192, 38, 211, 0.16);
+        }
+
+        body[data-style="s6"] {
+            --bg-canvas: #e0e7ff; --bg-pattern: none;
+            --card-bg: #ffffff; --soft-panel: #eef2ff;
+            --ink-primary: #171c3a; --ink-secondary: #525b88;
+            --accent-main: #4f46e5; --accent-tint: rgba(79, 70, 229, 0.13);
+            --border-light: rgba(79, 70, 229, 0.15);
+        }
+        body.for-boy-theme[data-style="s6"] {
+            --bg-canvas: #ffe4e6; --bg-pattern: none;
+            --card-bg: #ffffff; --soft-panel: #fff1f2;
+            --ink-primary: #301218; --ink-secondary: #7e525c;
+            --accent-main: #e11d48; --accent-tint: rgba(225, 29, 72, 0.13);
+            --border-light: rgba(225, 29, 72, 0.16);
+        }
+
+        body[data-style="s7"] {
+            --bg-canvas: #ccfbf1; --bg-pattern: none;
+            --card-bg: #ffffff; --soft-panel: #f0fdfa;
+            --ink-primary: #112a29; --ink-secondary: #4a6e6c;
+            --accent-main: #0d9488; --accent-tint: rgba(13, 148, 136, 0.14);
+            --border-light: rgba(13, 148, 136, 0.16);
+        }
+        body.for-boy-theme[data-style="s7"] {
+            --bg-canvas: #f6efe6; --bg-pattern: none;
+            --card-bg: #fffdfa; --soft-panel: #faf5ef;
+            --ink-primary: #2c2019; --ink-secondary: #766257;
+            --accent-main: #be185d; --accent-tint: rgba(190, 24, 93, 0.12);
+            --border-light: rgba(190, 24, 93, 0.14);
+        }
+
+        body[data-style="s8"] {
+            --bg-canvas: #cffafe; --bg-pattern: none;
+            --card-bg: #ffffff; --soft-panel: #ecfeff;
+            --ink-primary: #0e2933; --ink-secondary: #486c7a;
+            --accent-main: #0891b2; --accent-tint: rgba(8, 145, 178, 0.14);
+            --border-light: rgba(8, 145, 178, 0.16);
+        }
+        body.for-boy-theme[data-style="s8"] {
+            --bg-canvas: #ede9fe; --bg-pattern: none;
+            --card-bg: #ffffff; --soft-panel: #f5f3ff;
+            --ink-primary: #221742; --ink-secondary: #685b94;
+            --accent-main: #9333ea; --accent-tint: rgba(147, 51, 234, 0.14);
+            --border-light: rgba(147, 51, 234, 0.16);
+        }
+
+        body[data-style="s9"] {
+            --bg-canvas: #dbeafe; --bg-pattern: none;
+            --card-bg: #ffffff; --soft-panel: #eff6ff;
+            --ink-primary: #111827; --ink-secondary: #4b5563;
+            --accent-main: #1d4ed8; --accent-tint: rgba(29, 78, 216, 0.13);
+            --border-light: rgba(29, 78, 216, 0.15);
+        }
+        body.for-boy-theme[data-style="s9"] {
+            --bg-canvas: #fce7f3; --bg-pattern: none;
+            --card-bg: #ffffff; --soft-panel: #fdf2f8;
+            --ink-primary: #2d1424; --ink-secondary: #7b556d;
+            --accent-main: #f472b6; --accent-tint: rgba(244, 114, 182, 0.18);
+            --border-light: rgba(244, 114, 182, 0.22);
+        }
+
+        body[data-style="s10"] {
+            --bg-canvas: #111827; --bg-pattern: none;
+            --card-bg: #1c2538; --soft-panel: #25314a;
+            --ink-primary: #f9fafb; --ink-secondary: #9ca3af;
+            --accent-main: #60a5fa; --accent-tint: rgba(96, 165, 250, 0.18);
+            --border-light: rgba(255, 255, 255, 0.12);
+        }
+        body.for-boy-theme[data-style="s10"] {
+            --bg-canvas: #24121d; --bg-pattern: none;
+            --card-bg: #331929; --soft-panel: #422136;
+            --ink-primary: #fdf2f8; --ink-secondary: #e2b8d1;
+            --accent-main: #f472b6; --accent-tint: rgba(244, 114, 182, 0.2);
+            --border-light: rgba(255, 255, 255, 0.12);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--bg-canvas);
+            background-image: var(--bg-pattern);
+            background-size: var(--bg-pattern-size);
+            color: var(--ink-primary);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 18px 14px;
+            transition: background-color 0.35s ease, color 0.35s ease;
+        }
+
+        .mode-switch {
+            display: flex;
+            gap: 5px;
+            background: var(--card-bg);
+            padding: 5px;
+            border-radius: 999px;
+            border: 1px solid var(--border-light);
+            box-shadow: 0 8px 20px rgba(23, 25, 35, 0.06);
+            margin-bottom: 10px;
+        }
+
+        .mode-tab {
+            border: none;
+            background: transparent;
+            color: var(--ink-secondary);
+            font-family: var(--font-display);
+            font-size: 12px;
+            font-weight: 600;
+            padding: 7px 15px;
+            border-radius: 999px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .mode-tab.active {
+            background: var(--accent-main);
+            color: #ffffff;
+        }
+
+    
+        .top-picker-bar {
+            width: 100%;
+            max-width: 424px;
+            background: var(--card-bg);
+            border: 1px solid var(--border-light);
+            border-radius: 24px;
+            padding: 12px 13px;
+            margin-bottom: 12px;
+            box-shadow: 0 10px 24px rgba(23, 25, 35, 0.06);
+            transition: background-color 0.35s ease, border-color 0.35s ease;
+        }
+
+        .picker-top-line {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+
+        .picker-badge {
+            font-family: var(--font-display);
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--accent-main);
+        }
+
+        .picker-section-label {
+            font-family: var(--font-display);
+            font-size: 10px;
+            font-weight: 700;
+            color: var(--ink-secondary);
+            letter-spacing: 0.5px;
+            margin: 6px 0 5px;
+        }
+
+        .picker-section-label:first-of-type {
+            margin-top: 0;
+        }
+
+        .grid-5 {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 5px;
+        }
+
+        .grid-btn {
+            border: 1px solid var(--border-light);
+            background: var(--soft-panel);
+            color: var(--ink-primary);
+            font-family: var(--font-display);
+            font-size: 10px;
+            font-weight: 600;
+            padding: 6px 4px;
+            border-radius: 10px;
+            cursor: pointer;
+            text-align: center;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            transition: all 0.18s ease;
+        }
+
+        .grid-btn.active {
+            background: var(--accent-main);
+            color: #ffffff;
+            border-color: var(--accent-main);
+        }
+
+        .invite-shell {
+            width: 100%;
+            max-width: 424px;
+            background: var(--card-bg);
+            border-radius: 32px;
+            padding: 20px 18px;
+            border: 1px solid var(--border-light);
+            box-shadow: var(--card-shadow);
+            perspective: 1100px;
+            transition: background-color 0.35s ease, border-color 0.35s ease;
+        }
+
+        .invite-shell.anim-style {
+            animation: styleMorphFlash 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        @keyframes styleMorphFlash {
+            0% { transform: scale(0.985); box-shadow: 0 0 0 0 var(--accent-tint); }
+            50% { transform: scale(1.012); box-shadow: 0 0 0 8px var(--accent-tint); }
+            100% { transform: scale(1); box-shadow: var(--card-shadow); }
+        }
+
+        .invite-shell.anim-font * {
+            animation: fontShiftAnim 0.36s ease;
+        }
+
+        @keyframes fontShiftAnim {
+            0% { opacity: 0.45; transform: translateY(3px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+
+        .after-open-only {
+            display: none;
+            animation: softAppear 0.38s ease both;
+        }
+
+        .invite-shell.opened .after-open-only {
+            display: block;
+        }
+
+        @keyframes softAppear {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .top-strip {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+
+        .couple-badge {
+            background: var(--accent-tint);
+            color: var(--accent-main);
+            font-family: var(--font-display);
+            font-size: 12px;
+            font-weight: 600;
+            padding: 6px 13px;
+            border-radius: 999px;
+            cursor: pointer;
+        }
+
+        .mini-pill {
+            background: var(--soft-panel);
+            color: var(--ink-secondary);
+            font-family: var(--font-display);
+            font-size: 10.5px;
+            font-weight: 600;
+            padding: 5px 11px;
+            border-radius: 999px;
+            border: 1px solid var(--border-light);
+        }
+
+        .header-block {
+            margin-bottom: 16px;
+        }
+
+        .header-block h1 {
+            font-family: var(--font-display);
+            font-size: 25px;
+            font-weight: 700;
+            line-height: 1.18;
+            color: var(--ink-primary);
+            margin-bottom: 6px;
+        }
+
+        .header-block h1 span {
+            color: var(--accent-main);
+        }
+
+        .header-block p {
+            font-size: 13px;
+            color: var(--ink-secondary);
+            line-height: 1.5;
+        }
+
+        .profile-card {
+            background: var(--soft-panel);
+            border: 1.5px solid var(--border-light);
+            border-radius: 26px;
+            padding: 17px;
+            margin-bottom: 14px;
+            position: relative;
+            overflow: hidden;
+            transform-style: preserve-3d;
+            animation: gentleSpin 4.8s ease-in-out infinite;
+            transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease, border-color 0.3s ease, background-color 0.35s ease;
+        }
+
+        @keyframes gentleSpin {
+            0% { transform: rotateY(-14deg) rotateZ(-1.5deg) scale(0.97); }
+            50% { transform: rotateY(14deg) rotateZ(1.5deg) scale(1); }
+            100% { transform: rotateY(-14deg) rotateZ(-1.5deg) scale(0.97); }
+        }
+
+        .profile-card.expanded {
+            animation: none;
+            transform: rotateY(0deg) rotateZ(0deg) scale(1.02);
+            border-color: var(--accent-main);
+            box-shadow: 0 18px 34px -12px var(--accent-tint);
+        }
+
+        .cover-veil {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(150deg, #171923 0%, #2b3554 100%);
+            color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 18px;
+            z-index: 6;
+            cursor: pointer;
+        }
+
+        .cover-veil.hide {
+            display: none;
+        }
+
+        .card-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+
+        .card-label {
+            font-family: var(--font-display);
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 0.7px;
+            text-transform: uppercase;
+            color: var(--accent-main);
+        }
+
+        .edit-action {
+            border: 1px solid var(--border-light);
+            background: var(--card-bg);
+            color: var(--ink-primary);
+            font-family: var(--font-body);
+            font-size: 11px;
+            font-weight: 600;
+            padding: 4px 10px;
+            border-radius: 999px;
+            cursor: pointer;
+        }
+
+        .person-row {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+            margin-bottom: 11px;
+        }
+
+        .avatar-ring {
+            width: 74px;
+            height: 74px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 2.5px solid var(--accent-main);
+            background: #ffffff;
+            flex-shrink: 0;
+        }
+
+        .avatar-ring img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .person-name {
+            font-family: var(--font-display);
+            font-size: 19px;
+            font-weight: 700;
+            margin-bottom: 2px;
+        }
+
+        .person-meta {
+            font-size: 12px;
+            color: var(--ink-secondary);
+            font-weight: 500;
+        }
+
+        .person-bio {
+            background: var(--card-bg);
+            border: 1px solid var(--border-light);
+            border-radius: 16px;
+            padding: 11px 13px;
+            font-size: 12.5px;
+            line-height: 1.52;
+            margin-bottom: 11px;
+        }
+
+        .link-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 7px;
+        }
+
+        .link-pill {
+            background: var(--card-bg);
+            border: 1px solid var(--border-light);
+            color: var(--ink-primary);
+            text-decoration: none;
+            font-family: var(--font-display);
+            font-size: 11.5px;
+            font-weight: 600;
+            padding: 6px 12px;
+            border-radius: 999px;
+            cursor: pointer;
+        }
+        .edit-form {
+            display: none;
+            flex-direction: column;
+            gap: 7px;
+        }
+
+        .edit-form.open {
+            display: flex;
+        }
+
+        .photo-upload-box {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            background: var(--card-bg);
+            padding: 7px;
+            border-radius: 14px;
+            border: 1px dashed var(--accent-main);
+        }
+
+        .photo-upload-box img {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .upload-trigger {
+            flex: 1;
+            background: var(--accent-main);
+            color: #ffffff;
+            font-family: var(--font-display);
+            font-size: 11.5px;
+            font-weight: 600;
+            padding: 7px;
+            border-radius: 999px;
+            text-align: center;
+            cursor: pointer;
+        }
+
+        .edit-form input[type="text"],
+        .edit-form input[type="date"] {
+            width: 100%;
+            background: var(--card-bg);
+            border: 1px solid var(--border-light);
+            color: var(--ink-primary);
+            font-family: var(--font-body);
+            padding: 8px 12px;
+            border-radius: 12px;
+            font-size: 12px;
+            outline: none;
+        }
+        .schedule-card {
+            background: var(--soft-panel);
+            border: 1.5px solid var(--border-light);
+            border-radius: 26px;
+            padding: 15px 16px;
+            margin-bottom: 14px;
+        }
+
+        .countdown-pill {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: var(--accent-tint);
+            color: var(--accent-main);
+            font-family: var(--font-display);
+            font-size: 12px;
+            font-weight: 600;
+            padding: 8px 13px;
+            border-radius: 999px;
+            margin-bottom: 11px;
+        }
+
+        .schedule-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 9px;
+        }
+
+        .schedule-item {
+            background: var(--card-bg);
+            border: 1px solid var(--border-light);
+            border-radius: 15px;
+            padding: 9px 12px;
+        }
+
+        .schedule-item small {
+            display: block;
+            font-family: var(--font-display);
+            font-size: 9.5px;
+            font-weight: 600;
+            color: var(--ink-secondary);
+            margin-bottom: 2px;
+        }
+
+        .schedule-item strong {
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .open-invite-btn {
+            width: 100%;
+            border: none;
+            border-radius: 999px;
+            padding: 14px;
+            background: var(--accent-main);
+            color: #ffffff;
+            font-family: var(--font-display);
+            font-size: 13.5px;
+            font-weight: 600;
+            cursor: pointer;
+            margin-bottom: 8px;
+            transition: transform 0.15s ease;
+        }
+
+        .open-invite-btn:active { transform: scale(0.98); }
+
+        .share-invite-btn {
+            width: 100%;
+            border: 1.5px solid var(--accent-main);
+            border-radius: 999px;
+            padding: 11px;
+            background: transparent;
+            color: var(--accent-main);
+            font-family: var(--font-display);
+            font-size: 12.5px;
+            font-weight: 600;
+            cursor: pointer;
+            margin-bottom: 10px;
+        }
+        .after-sent-only {
+            display: none;
+            animation: softAppear 0.32s ease both;
+        }
+
+        .after-sent-only.show {
+            display: block;
+        }
+
+        .separate-decision-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-top: 4px;
+        }
+
+        .btn-yes-solo {
+            border: none;
+            border-radius: 999px;
+            padding: 13px 10px;
+            background: #10b981;
+            color: #ffffff;
+            font-family: var(--font-display);
+            font-size: 12.5px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.15s ease;
+        }
+
+        .btn-yes-solo:active { transform: scale(0.97); }
+
+        .btn-no-solo {
+            border: 1.5px solid var(--border-light);
+            border-radius: 999px;
+            padding: 13px 10px;
+            background: var(--soft-panel);
+            color: var(--ink-primary);
+            font-family: var(--font-display);
+            font-size: 12.5px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.15s ease;
+        }
+
+        .btn-no-solo:active { transform: scale(0.97); }
+
+        .decision-state-banner {
+            display: none;
+            margin-top: 10px;
+            padding: 10px 13px;
+            border-radius: 16px;
+            background: var(--soft-panel);
+            border: 1px solid var(--border-light);
+            font-size: 12px;
+            font-weight: 600;
+            text-align: center;
+        }
+
+        .decision-state-banner.show {
+            display: block;
+        }
+
+        .send-response-link-btn {
+            display: none;
+            width: 100%;
+            margin-top: 8px;
+            border: none;
+            border-radius: 999px;
+            padding: 10px;
+            background: var(--accent-main);
+            color: #ffffff;
+            font-family: var(--font-display);
+            font-size: 11.5px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .send-response-link-btn.show {
+            display: block;
+        }
+
+        .url-copy-box {
+            display: none;
+            margin-top: 9px;
+        }
+
+        .url-copy-box.open {
+            display: block;
+        }
+
+        .url-copy-box input {
+            width: 100%;
+            padding: 8px 11px;
+            border-radius: 12px;
+            border: 1px solid var(--border-light);
+            background: var(--soft-panel);
+            color: var(--ink-primary);
+            font-size: 11px;
+        }
+
+        .feedback-line {
+            text-align: center;
+            font-family: var(--font-display);
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--accent-main);
+            margin-top: 10px;
+            min-height: 16px;
+        }
+    </style>
+</head>
+<body data-style="s1">
+
+<div class="mode-switch" id="modeSwitch">
+    <button class="mode-tab active" id="tabGirl" onclick="selectSide('forGirl')">👧 Охинд явуулах</button>
+    <button class="mode-tab" id="tabBoy" onclick="selectSide('forBoy')">👦 Залууд явуулах</button>
+</div>
+
+<div class="top-picker-bar" id="topPickerBar">
+    <div class="picker-top-line">
+        <span class="picker-badge" id="genderStyleLabel">👔 ЭРЭГТЭЙ ЗАГВАР & ФОНТ</span>
+        <span class="picker-badge" id="activeSelectionSummary">Poppins • Ocean</span>
+    </div>
+
+    <div class="picker-section-label">🔤 ФОНТ</div>
+    <div class="grid-5" id="fontGrid5">
+        <button class="grid-btn active" data-font="f1" onclick="chooseFont('f1')" title="Poppins">Poppins</button>
+        <button class="grid-btn" data-font="f2" onclick="chooseFont('f2')" title="Space Grotesk">Grotesk</button>
+        <button class="grid-btn" data-font="f3" onclick="chooseFont('f3')" title="Fredoka">Fredoka</button>
+        <button class="grid-btn" data-font="f4" onclick="chooseFont('f4')" title="Cormorant">Cormorant</button>
+        <button class="grid-btn" data-font="f5" onclick="chooseFont('f5')" title="Playfair">Playfair</button>
+        <button class="grid-btn" data-font="f6" onclick="chooseFont('f6')" title="Plus Jakarta">Jakarta</button>
+        <button class="grid-btn" data-font="f7" onclick="chooseFont('f7')" title="Montserrat">Montser</button>
+        <button class="grid-btn" data-font="f8" onclick="chooseFont('f8')" title="Quicksand">Quicksand</button>
+        <button class="grid-btn" data-font="f9" onclick="chooseFont('f9')" title="Cinzel">Cinzel</button>
+        <button class="grid-btn" data-font="f10" onclick="chooseFont('f10')" title="JetBrains Mono">Mono</button>
+    </div>
+
+    <div class="picker-section-label" id="styleSectionLabel">🎨 ЗАГВАР</div>
+    <div class="grid-5" id="styleGrid5"></div>
+</div>
+
+<div class="invite-shell" id="inviteShell">
+    <div class="after-open-only" id="headerPart">
+        <div class="top-strip">
+            <div class="couple-badge" onclick="editHosts()">
+                💑 <span id="hostsDisplay">Тэмүүлэн & Номин</span> <small id="hostsPencil">✏️</small>
+            </div>
+            <div class="mini-pill" id="activeStyleBadge">OCEAN</div>
+        </div>
+
+        <div class="header-block">
+            <h1>Гоё Болзоо <span>Хүлээж Байна ✨</span></h1>
+            <p id="introSub">Манай найз залуу чамтай заавал танилцах ёстой гэж бид хоёр шийдлээ.</p>
+        </div>
+    </div>
+
+    <div class="profile-card" id="profileCard">
+        <div class="cover-veil" id="coverVeil" onclick="unlockInvite()">
+            <div style="font-size: 32px; margin-bottom: 6px;" id="veilEmoji">🕶️</div>
+            <div style="font-family: var(--font-display); font-size: 15.5px; font-weight: 700;" id="veilTitle">ЧАМТАЙ УУЛЗАХ ЗАЛУУ</div>
+            <div style="font-size: 12px; opacity: 0.82; margin-top: 4px;">Дарж урилгыг нээх ✨</div>
+        </div>
+
+        <div class="card-top">
+            <span class="card-label" id="cardRoleLabel">ТҮҮНИЙ ПРОФАЙЛ</span>
+            <button class="edit-action" id="editProfileBtn" onclick="toggleProfileEdit()">✏️ Засах</button>
+        </div>
+
+        <div id="profileView">
+            <div class="person-row">
+                <div class="avatar-ring">
+                    <img id="avatarImg" src="" alt="Зураг" onerror="fallbackPhoto(this)">
+                </div>
+                <div>
+                    <div class="person-name" id="nameOut">Бат-Эрдэнэ</div>
+                    <div class="person-meta" id="metaOut">24 нас • Программист</div>
+                </div>
+            </div>
+            <div class="person-bio" id="bioOut">
+                Хөгжилтэй, халамжтай, спортод дуртай. Яриа нийлэхэд амархан залуу.
+            </div>
+            <div class="link-pills">
+                <a class="link-pill" id="igHref" href="#" target="_blank">📸 <span id="igOut">@bataa_dev</span></a>
+                <div class="link-pill" onclick="copyValue('phoneOut')">📞 <span id="phoneOut">9911-XXXX</span></div>
+            </div>
+        </div>
+
+        <div class="edit-form" id="profileEdit">
+            <div class="photo-upload-box">
+                <img id="avatarPreview" src="" alt="Preview" onerror="fallbackPhoto(this)">
+                <label class="upload-trigger" for="avatarFile">📷 Зураг сонгох</label>
+                <input type="file" id="avatarFile" accept="image/*" style="display:none;" onchange="onFilePicked(event)">
+            </div>
+            <input type="text" id="photoUrlBox" placeholder="Линкээр явуулах бол зургийн URL (https://...)" oninput="onUrlTyped(this.value)">
+            <input type="text" id="nameBox" placeholder="Нэр">
+            <input type="text" id="metaBox" placeholder="Нас & Мэргэжил">
+            <input type="text" id="bioBox" placeholder="Товч танилцуулга">
+            <input type="text" id="igBox" placeholder="Instagram (@username)">
+            <input type="text" id="phoneBox" placeholder="Утасны дугаар">
+        </div>
+    </div>
+
+    <button class="open-invite-btn" id="openBtn" onclick="unlockInvite()">Урилгыг нээх ✨</button>
+
+    
+    <div class="after-open-only" id="bottomPart">
+        <div class="schedule-card">
+            <div class="countdown-pill">
+                <span id="countdownOut">⏳ Тооцоолж байна...</span>
+                <span id="dateTagOut"></span>
+            </div>
+
+            <div class="card-top" style="margin-bottom: 8px;">
+                <span class="card-label">ГАЗАР & ЦАГ</span>
+                <button class="edit-action" id="editScheduleBtn" onclick="toggleScheduleEdit()">✏️ Засах</button>
+            </div>
+
+            <div class="schedule-grid" id="scheduleView">
+                <div class="schedule-item"><small>ӨДӨР & ЦАГ</small><strong id="whenOut">19:00</strong></div>
+                <div class="schedule-item"><small>ХААНА</small><strong id="whereOut">Rosewood Kitchen</strong></div>
+                <div class="schedule-item"><small>ДРЕСС КОД</small><strong id="dressOut">Чөлөөт загварлаг</strong></div>
+                <div class="schedule-item"><small>ЗОХИОН БАЙГУУЛАГЧ</small><strong id="hostNoteOut">Бид 2 даана 😎</strong></div>
+            </div>
+
+            <div class="edit-form" id="scheduleEdit" style="margin-top: 8px;">
+                <input type="date" id="dateBox">
+                <input type="text" id="timeBox" placeholder="Цаг (Жишээ: 19:00)">
+                <input type="text" id="placeBox" placeholder="Хаана">
+                <input type="text" id="dressBox" placeholder="Дресс код">
+                <input type="text" id="hostNoteBox" placeholder="Тэмдэглэл">
+            </div>
+        </div>
+
+        <button class="share-invite-btn" id="shareBtn" onclick="createInviteLink()">🔗 Урилгын линк үүсгэж хуулах</button>
+
+        <div class="url-copy-box" id="urlBox">
+            <input type="text" id="urlOutput" readonly onclick="this.select()">
+        </div>
+
+        
+        <div class="after-sent-only" id="afterSentBox">
+            <div class="separate-decision-row">
+                <button class="btn-yes-solo" onclick="setDecision('yes')">💖 Зөвшөөрөх</button>
+                <button class="btn-no-solo" onclick="setDecision('no')">🙈 Татгалзах</button>
+            </div>
+
+            <div class="decision-state-banner" id="decisionBanner"></div>
+            <button class="send-response-link-btn" id="sendDecisionLinkBtn" onclick="createDecisionLink()">🔗 Хариутай линкийг хуулах</button>
+        </div>
+    </div>
+
+    <div class="feedback-line" id="feedbackOut"></div>
+</div>
+
+<script>
+    const defaultAvatars = {
+        forGirl: "https://api.dicebear.com/7.x/micah/svg?seed=Oliver&backgroundColor=dbeafe",
+        forBoy: "https://api.dicebear.com/7.x/micah/svg?seed=Mila&backgroundColor=fce7f3"
+    };
+
+    const fontPresets = {
+        f1:  { display: "'Poppins', sans-serif",           body: "'Inter', sans-serif",            label: "Poppins" },
+        f2:  { display: "'Space Grotesk', sans-serif",    body: "'Outfit', sans-serif",           label: "Grotesk" },
+        f3:  { display: "'Fredoka', sans-serif",          body: "'DM Sans', sans-serif",          label: "Fredoka" },
+        f4:  { display: "'Cormorant Garamond', serif",    body: "'Manrope', sans-serif",          label: "Cormorant" },
+        f5:  { display: "'Playfair Display', serif",      body: "'Plus Jakarta Sans', sans-serif",label: "Playfair" },
+        f6:  { display: "'Plus Jakarta Sans', sans-serif",body: "'Inter', sans-serif",            label: "Jakarta" },
+        f7:  { display: "'Montserrat', sans-serif",       body: "'Raleway', sans-serif",          label: "Montser" },
+        f8:  { display: "'Quicksand', sans-serif",        body: "'Rubik', sans-serif",            label: "Quicksand" },
+        f9:  { display: "'Cinzel', serif",                body: "'Manrope', sans-serif",          label: "Cinzel" },
+        f10: { display: "'JetBrains Mono', monospace",    body: "'Outfit', sans-serif",           label: "Mono" }
+    };
+
+    const genderStyleNames = {
+        forGirl: {
+            s1:  "Ocean",
+            s2:  "Emerald",
+            s3:  "Cobalt",
+            s4:  "Slate",
+            s5:  "Amber",
+            s6:  "Indigo",
+            s7:  "Teal",
+            s8:  "Cyan",
+            s9:  "Sapphire",
+            s10: "Navy"
+        },
+        forBoy: {
+            s1:  "Rose",
+            s2:  "Lavender",
+            s3:  "Peach",
+            s4:  "Berry",
+            s5:  "Orchid",
+            s6:  "Coral",
+            s7:  "Champagne",
+            s8:  "Lilac",
+            s9:  "Blush",
+            s10: "Velvet"
+        }
+    };
+
+    const guestProfiles = {
+        forGirl: {
+            name: "Бат-Эрдэнэ",
+            meta: "24 нас • Программист",
+            bio: "Хөгжилтэй, халамжтай, спортод дуртай. Яриа нийлэхэд амархан залуу.",
+            ig: "@bataa_dev",
+            phone: "9911-XXXX",
+            photo: defaultAvatars.forGirl
+        },
+        forBoy: {
+            name: "Анужин",
+            meta: "23 нас • Дизайнер",
+            bio: "Эерэг энергитэй, кофе болон аялалд дуртай. Хамт байхад уйдахгүй охин.",
+            ig: "@anujin_art",
+            phone: "8811-XXXX",
+            photo: defaultAvatars.forBoy
+        }
+    };
+
+    function isoPlusDays(n) {
+        const dt = new Date();
+        dt.setDate(dt.getDate() + n);
+        return dt.toISOString().split('T')[0];
+    }
+
+    let scheduleInfo = {
+        hosts: "Тэмүүлэн & Номин",
+        date: isoPlusDays(5),
+        time: "19:00",
+        place: "Rosewood Kitchen",
+        dress: "Чөлөөт загварлаг",
+        note: "Бид 2 даана 😎"
+    };
+
+    let activeSide = 'forGirl';
+    let activeFont = 'f1';
+    let activeStyle = 's1';
+    let isRecipientView = false;
+    let isOpened = false;
+    let inviteSentOrCopied = false;
+    let chosenDecision = null;
+
+    function encodeObj(data) {
+        const bytes = new TextEncoder().encode(JSON.stringify(data));
+        let bin = "";
+        for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+        return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+    }
+
+    function decodeObj(token) {
+        let b64 = token.replace(/-/g, '+').replace(/_/g, '/');
+        while (b64.length % 4) b64 += '=';
+        const bin = atob(b64);
+        const bytes = new Uint8Array(bin.length);
+        for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+        return JSON.parse(new TextDecoder().decode(bytes));
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+        const q = new URLSearchParams(window.location.search);
+        if (q.has('d')) {
+            try {
+                const parsed = decodeObj(q.get('d'));
+                isRecipientView = true;
+                inviteSentOrCopied = true;
+                activeSide = parsed.side === 'boy' ? 'forBoy' : 'forGirl';
+
+                document.getElementById('modeSwitch').style.display = 'none';
+                document.getElementById('editProfileBtn').style.display = 'none';
+                document.getElementById('editScheduleBtn').style.display = 'none';
+                document.getElementById('hostsPencil').style.display = 'none';
+                document.getElementById('shareBtn').style.display = 'none';
+
+                if (parsed.p) {
+                    Object.assign(guestProfiles[activeSide], parsed.p);
+                    if (!parsed.p.photo || !parsed.p.photo.startsWith('http')) {
+                        guestProfiles[activeSide].photo = defaultAvatars[activeSide];
+                    }
+                }
+                if (parsed.s) {
+                    Object.assign(scheduleInfo, parsed.s);
+                }
+                if (parsed.font && fontPresets[parsed.font]) activeFont = parsed.font;
+                if (parsed.style) activeStyle = parsed.style;
+                if (parsed.ans) {
+                    chosenDecision = parsed.ans;
+                    isOpened = true;
+                }
+            } catch (err) {}
+        } else {
+            ['forGirl', 'forBoy'].forEach(side => {
+                ['name', 'meta', 'bio', 'ig', 'phone', 'photo'].forEach(k => {
+                    try {
+                        const saved = localStorage.getItem(`clean10_${side}_${k}`);
+                        if (saved) guestProfiles[side][k] = saved;
+                    } catch (err) {}
+                });
+            });
+            Object.keys(scheduleInfo).forEach(k => {
+                try {
+                    const saved = localStorage.getItem(`clean10_s_${k}`);
+                    if (saved) scheduleInfo[k] = saved;
+                } catch (err) {}
+            });
+            try {
+                const savedFont = localStorage.getItem('clean10_font');
+                if (savedFont && fontPresets[savedFont]) activeFont = savedFont;
+                const savedStyle = localStorage.getItem('clean10_style');
+                if (savedStyle) activeStyle = savedStyle;
+                const savedAns = localStorage.getItem('clean10_decision');
+                if (savedAns === 'yes' || savedAns === 'no') chosenDecision = savedAns;
+            } catch (err) {}
+        }
+        rebuildStyleGrid5();
+        applyThemeLook(false, false);
+        renderUI();
+    });
+
+    function rebuildStyleGrid5() {
+        const names = genderStyleNames[activeSide];
+        const grid = document.getElementById('styleGrid5');
+        grid.innerHTML = '';
+
+        Object.keys(names).forEach(key => {
+            const btn = document.createElement('button');
+            btn.className = 'grid-btn' + (key === activeStyle ? ' active' : '');
+            btn.setAttribute('data-style', key);
+            btn.textContent = names[key];
+            btn.title = names[key];
+            btn.onclick = () => chooseStyle(key);
+            grid.appendChild(btn);
+        });
+
+        document.getElementById('genderStyleLabel').textContent = activeSide === 'forGirl'
+            ? "👔 ЭРЭГТЭЙ ЗАГВАР "
+            : "👗 ЭМЭГТЭЙ ЗАГВАР";
+    }
+
+    function triggerAnimClass(cls, durationMs) {
+        const shell = document.getElementById('inviteShell');
+        shell.classList.remove(cls);
+        void shell.offsetWidth;
+        shell.classList.add(cls);
+        setTimeout(() => shell.classList.remove(cls), durationMs);
+    }
+
+    function applyThemeLook(animateFont, animateStyle) {
+        const preset = fontPresets[activeFont] || fontPresets.f1;
+        document.documentElement.style.setProperty('--font-display', preset.display);
+        document.documentElement.style.setProperty('--font-body', preset.body);
+        document.body.setAttribute('data-style', activeStyle);
+
+        document.querySelectorAll('[data-font]').forEach(btn => {
+            btn.classList.toggle('active', btn.getAttribute('data-font') === activeFont);
+        });
+        document.querySelectorAll('[data-style]').forEach(btn => {
+            btn.classList.toggle('active', btn.getAttribute('data-style') === activeStyle);
+        });
+
+        const sLabel = genderStyleNames[activeSide][activeStyle] || "Theme";
+        document.getElementById('activeStyleBadge').textContent = sLabel.toUpperCase();
+        document.getElementById('activeSelectionSummary').textContent = `${preset.label} • ${sLabel}`;
+
+        if (animateFont) triggerAnimClass('anim-font', 380);
+        if (animateStyle) triggerAnimClass('anim-style', 520);
+    }
+
+    function chooseFont(fontKey) {
+        if (!fontPresets[fontKey]) return;
+        activeFont = fontKey;
+        try { localStorage.setItem('clean10_font', fontKey); } catch (err) {}
+        applyThemeLook(true, false);
+        setFeedback(`🔤 Фонт солигдлоо: ${fontPresets[fontKey].label}`);
+    }
+
+    function chooseStyle(styleKey) {
+        activeStyle = styleKey;
+        try { localStorage.setItem('clean10_style', styleKey); } catch (err) {}
+        applyThemeLook(false, true);
+        const sName = genderStyleNames[activeSide][styleKey] || styleKey;
+        setFeedback(`🎨 Загвар шинэчлэгдлээ: ${sName}`);
+    }
+
+    function fallbackPhoto(img) {
+        img.onerror = null;
+        img.src = defaultAvatars[activeSide];
+    }
+
+    function selectSide(side) {
+        activeSide = side;
+        isOpened = false;
+        inviteSentOrCopied = false;
+        chosenDecision = null;
+        document.getElementById('tabGirl').classList.toggle('active', side === 'forGirl');
+        document.getElementById('tabBoy').classList.toggle('active', side === 'forBoy');
+        document.getElementById('urlBox').classList.remove('open');
+        rebuildStyleGrid5();
+        applyThemeLook(false, true);
+        renderUI();
+    }
+
+    function updateCountdown() {
+        const textEl = document.getElementById('countdownOut');
+        const tagEl = document.getElementById('dateTagOut');
+        tagEl.textContent = scheduleInfo.date || "";
+
+        if (!scheduleInfo.date) {
+            textEl.textContent = "⏳ Огноо тохируулаагүй";
+            return;
+        }
+        const parts = scheduleInfo.date.split('-');
+        if (parts.length !== 3) {
+            textEl.textContent = "⏳ Огноо шалгана уу";
+            return;
+        }
+        const target = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+        const now = new Date();
+        const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+        const diff = Math.round((target - today) / 86400000);
+
+        if (diff > 1) textEl.textContent = `⏳ Болзоо хүртэл ${diff} хоног үлдлээ`;
+        else if (diff === 1) textEl.textContent = "⏳ Маргааш болзооны өдөр!";
+        else if (diff === 0) textEl.textContent = "🎉 Яг өнөөдөр болзооны өдөр!";
+        else textEl.textContent = `✨ ${Math.abs(diff)} хоногийн өмнөх болзоо`;
+    }
+
+    function renderDecisionControls() {
+        const wrap = document.getElementById('afterSentBox');
+        const banner = document.getElementById('decisionBanner');
+        const linkBtn = document.getElementById('sendDecisionLinkBtn');
+
+        wrap.classList.toggle('show', inviteSentOrCopied);
+
+        if (!chosenDecision) {
+            banner.classList.remove('show');
+            linkBtn.classList.remove('show');
+            return;
+        }
+        banner.classList.add('show');
+        linkBtn.classList.add('show');
+        if (chosenDecision === 'yes') {
+            banner.style.color = "#10b981";
+            banner.textContent = "💖 Сонголт: Зөвшөөрсөн (Болзоонд очно)";
+        } else {
+            banner.style.color = "#f43f5e";
+            banner.textContent = "🙈 Сонголт: Татгалзсан (Энэ удаад өнжинө)";
+        }
+    }
+
+    function renderUI() {
+        const isGirl = activeSide === 'forGirl';
+        document.body.classList.toggle('for-boy-theme', !isGirl);
+        document.getElementById('veilEmoji').textContent = isGirl ? "🕶️" : "🌸";
+        document.getElementById('veilTitle').textContent = isGirl ? "ЧАМТАЙ УУЛЗАХ ЗАЛУУ" : "ЧАМТАЙ УУЛЗАХ ОХИН";
+        document.getElementById('cardRoleLabel').textContent = isGirl ? "ТҮҮНИЙ ПРОФАЙЛ" : "ТҮҮНИЙ ПРОФАЙЛ";
+        document.getElementById('introSub').textContent = isGirl
+            ? "Манай найз залуу чамтай заавал танилцах ёстой гэж бид хоёр шийдлээ."
+            : "Манай найз охин чамтай заавал танилцах ёстой гэж бид хоёр шийдлээ.";
+
+        const p = guestProfiles[activeSide];
+        document.getElementById('nameOut').textContent = p.name;
+        document.getElementById('metaOut').textContent = p.meta;
+        document.getElementById('bioOut').textContent = p.bio;
+        document.getElementById('igOut').textContent = p.ig;
+        document.getElementById('phoneOut').textContent = p.phone;
+
+        const photoSrc = p.photo || defaultAvatars[activeSide];
+        document.getElementById('avatarImg').src = photoSrc;
+        document.getElementById('avatarPreview').src = photoSrc;
+        document.getElementById('igHref').href = "https://instagram.com/" + p.ig.replace('@', '');
+
+        document.getElementById('hostsDisplay').textContent = scheduleInfo.hosts;
+        document.getElementById('whenOut').textContent = `${scheduleInfo.date} • ${scheduleInfo.time}`;
+        document.getElementById('whereOut').textContent = scheduleInfo.place;
+        document.getElementById('dressOut').textContent = scheduleInfo.dress;
+        document.getElementById('hostNoteOut').textContent = scheduleInfo.note;
+
+        const shell = document.getElementById('inviteShell');
+        const veil = document.getElementById('coverVeil');
+        const card = document.getElementById('profileCard');
+        const openBtn = document.getElementById('openBtn');
+
+        if (isOpened) {
+            shell.classList.add('opened');
+            veil.classList.add('hide');
+            card.classList.add('expanded');
+            openBtn.style.display = 'none';
+        } else {
+            shell.classList.remove('opened');
+            veil.classList.remove('hide');
+            card.classList.remove('expanded');
+            openBtn.style.display = 'block';
+        }
+
+        updateCountdown();
+        renderDecisionControls();
+    }
+
+    function unlockInvite() {
+        isOpened = true;
+        renderUI();
+        setFeedback("✨ Урилга нээгдлээ! Линкийг хуулж илгээнэ үү.");
+    }
+
+    function setDecision(ans) {
+        chosenDecision = ans;
+        try { localStorage.setItem('clean10_decision', ans); } catch (err) {}
+        renderDecisionControls();
+        setFeedback(ans === 'yes' ? "💖 Урилгыг зөвшөөрлөө!" : "🙈 Урилгаас татгалзлаа.");
+    }
+
+    function editHosts() {
+        if (isRecipientView) return;
+        const val = prompt("Хосуудын нэр:", scheduleInfo.hosts);
+        if (val && val.trim()) {
+            scheduleInfo.hosts = val.trim();
+            try { localStorage.setItem('clean10_s_hosts', scheduleInfo.hosts); } catch (err) {}
+            renderUI();
+        }
+    }
+
+    function onUrlTyped(val) {
+        const clean = val.trim();
+        if (clean.startsWith('http://') || clean.startsWith('https://')) {
+            document.getElementById('avatarPreview').src = clean;
+        }
+    }
+
+    function onFilePicked(ev) {
+        const file = ev.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = (e) => {
+            const img = new Image();
+            img.onload = () => {
+                const canvas = document.createElement('canvas');
+                canvas.width = 180;
+                canvas.height = 180;
+                const ctx = canvas.getContext('2d');
+                const side = Math.min(img.width, img.height);
+                const sx = (img.width - side) / 2;
+                const sy = (img.height - side) / 2;
+                ctx.drawImage(img, sx, sy, side, side, 0, 0, 180, 180);
+                const dataUrl = canvas.toDataURL('image/jpeg', 0.72);
+                guestProfiles[activeSide].photo = dataUrl;
+                document.getElementById('avatarPreview').src = dataUrl;
+                document.getElementById('avatarImg').src = dataUrl;
+                document.getElementById('photoUrlBox').value = "";
+                try { localStorage.setItem(`clean10_${activeSide}_photo`, dataUrl); } catch (err) {}
+                setFeedback("📷 Зураг энэ төхөөрөмжид солигдлоо!");
+            };
+            img.src = e.target.result;
+        };
+        reader.readAsDataURL(file);
+    }
+
+    function toggleProfileEdit() {
+        const view = document.getElementById('profileView');
+        const form = document.getElementById('profileEdit');
+        const btn = document.getElementById('editProfileBtn');
+        const p = guestProfiles[activeSide];
+
+        if (form.classList.contains('open')) {
+            const urlVal = document.getElementById('photoUrlBox').value.trim();
+            if (urlVal && (urlVal.startsWith('http://') || urlVal.startsWith('https://'))) {
+                p.photo = urlVal;
+            }
+            p.name = document.getElementById('nameBox').value.trim() || p.name;
+            p.meta = document.getElementById('metaBox').value.trim() || p.meta;
+            p.bio = document.getElementById('bioBox').value.trim() || p.bio;
+            p.ig = document.getElementById('igBox').value.trim() || p.ig;
+            p.phone = document.getElementById('phoneBox').value.trim() || p.phone;
+
+            ['name', 'meta', 'bio', 'ig', 'phone', 'photo'].forEach(k => {
+                try { localStorage.setItem(`clean10_${activeSide}_${k}`, p[k]); } catch (err) {}
+            });
+
+            form.classList.remove('open');
+            view.style.display = 'block';
+            btn.textContent = "✏️ Засах";
+            renderUI();
+            setFeedback("💾 Хадгалагдлаа!");
+        } else {
+            document.getElementById('avatarPreview').src = p.photo;
+            document.getElementById('photoUrlBox').value = p.photo.startsWith('http') ? p.photo : "";
+            document.getElementById('nameBox').value = p.name;
+            document.getElementById('metaBox').value = p.meta;
+            document.getElementById('bioBox').value = p.bio;
+            document.getElementById('igBox').value = p.ig;
+            document.getElementById('phoneBox').value = p.phone;
+
+            view.style.display = 'none';
+            form.classList.add('open');
+            btn.textContent = "💾 Хадгалах";
+        }
+    }
+
+    function toggleScheduleEdit() {
+        const view = document.getElementById('scheduleView');
+        const form = document.getElementById('scheduleEdit');
+        const btn = document.getElementById('editScheduleBtn');
+
+        if (form.classList.contains('open')) {
+            scheduleInfo.date = document.getElementById('dateBox').value || scheduleInfo.date;
+            scheduleInfo.time = document.getElementById('timeBox').value.trim() || scheduleInfo.time;
+            scheduleInfo.place = document.getElementById('placeBox').value.trim() || scheduleInfo.place;
+            scheduleInfo.dress = document.getElementById('dressBox').value.trim() || scheduleInfo.dress;
+            scheduleInfo.note = document.getElementById('hostNoteBox').value.trim() || scheduleInfo.note;
+
+            Object.keys(scheduleInfo).forEach(k => {
+                try { localStorage.setItem(`clean10_s_${k}`, scheduleInfo[k]); } catch (err) {}
+            });
+
+            form.classList.remove('open');
+            view.style.display = 'grid';
+            btn.textContent = "✏️ Засах";
+            renderUI();
+            setFeedback("💾 Газар цаг хадгалагдлаа!");
+        } else {
+            document.getElementById('dateBox').value = scheduleInfo.date;
+            document.getElementById('timeBox').value = scheduleInfo.time;
+            document.getElementById('placeBox').value = scheduleInfo.place;
+            document.getElementById('dressBox').value = scheduleInfo.dress;
+            document.getElementById('hostNoteBox').value = scheduleInfo.note;
+
+            view.style.display = 'none';
+            form.classList.add('open');
+            btn.textContent = "💾 Хадгалах";
+        }
+    }
+
+    function copyValue(id) {
+        const txt = document.getElementById(id).textContent;
+        copyText(txt, "📋 Хуулагдлаа: " + txt);
+    }
+
+    function buildUrlWithState(ansState, okText) {
+        const base = window.location.href.split('?')[0];
+        const p = guestProfiles[activeSide];
+        const safePhoto = (p.photo && p.photo.startsWith('http')) ? p.photo : "";
+
+        const payload = {
+            side: activeSide === 'forGirl' ? 'girl' : 'boy',
+            font: activeFont,
+            style: activeStyle,
+            p: {
+                name: p.name,
+                meta: p.meta,
+                bio: p.bio,
+                ig: p.ig,
+                phone: p.phone,
+                photo: safePhoto
+            },
+            s: scheduleInfo
+        };
+        if (ansState) payload.ans = ansState;
+
+        const fullUrl = `${base}?d=${encodeObj(payload)}`;
+        document.getElementById('urlOutput').value = fullUrl;
+        document.getElementById('urlBox').classList.add('open');
+        inviteSentOrCopied = true;
+        renderDecisionControls();
+        copyText(fullUrl, okText);
+    }
+
+    function createInviteLink() {
+        buildUrlWithState(null, "🔗 Урилгын линк хуулагдлаа! Зөвшөөрөх/татгалзах товчнууд гарлаа.");
+    }
+
+    function createDecisionLink() {
+        buildUrlWithState(chosenDecision, "🔗 Хариутай линк хуулагдлаа!");
+    }
+
+    function copyText(str, okMsg) {
+        if (navigator.clipboard && window.isSecureContext) {
+            navigator.clipboard.writeText(str).then(() => setFeedback(okMsg)).catch(() => fallbackCopyText(str, okMsg));
+        } else {
+            fallbackCopyText(str, okMsg);
+        }
+    }
+
+    function fallbackCopyText(str, okMsg) {
+        const ta = document.createElement('textarea');
+        ta.value = str;
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+            document.execCommand('copy');
+            setFeedback(okMsg);
+        } catch (err) {
+            setFeedback("📋 Доорх хайрцгаас линкийг хуулна уу.");
+        }
+        document.body.removeChild(ta);
+    }
+
+    function setFeedback(msg) {
+        document.getElementById('feedbackOut').textContent = msg;
+    }
+</script>
+
+</body>
+</html>
